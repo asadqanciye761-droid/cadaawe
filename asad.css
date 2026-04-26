@@ -1,0 +1,26 @@
+body{
+    background-image: url(images/download\ \(11\).jpg);
+    background-size: cover;
+}
+p{
+    color: white;
+    font-style: italic;
+}
+h1{
+    color: aqua;
+    text-align: center;
+    font-style: italic;
+}
+footer{
+    background-color: red;
+    color: white;
+    text-align: center;
+}
+h2{
+    color: blueviolet;
+    text-align: center;
+    background-color: white;
+}
+li{
+    color: white;
+}
